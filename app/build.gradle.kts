@@ -7,6 +7,15 @@ android {
     namespace = "com.funmaz38art.jee"
     compileSdk = 35
 
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
     defaultConfig {
         applicationId = "com.funmaz38art.jee"
         minSdk = 23
