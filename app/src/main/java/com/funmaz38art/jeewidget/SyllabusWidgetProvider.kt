@@ -248,6 +248,20 @@ class SyllabusWidgetProvider : AppWidgetProvider() {
             views.setOnClickPendingIntent(viewId, immutableBroadcast(context, intent, viewId))
         }
 
+        private fun setBroadcast(
+            views: RemoteViews,
+            context: Context,
+            viewId: Int,
+            action: String,
+            extra: String,
+            value: Int
+        ) {
+            val intent = Intent(context, SyllabusWidgetProvider::class.java)
+                .setAction(action)
+                .putExtra(extra, value)
+            views.setOnClickPendingIntent(viewId, immutableBroadcast(context, intent, viewId))
+        }
+
         private fun immutableBroadcast(context: Context, intent: Intent, requestCode: Int): PendingIntent {
             intent.data = android.net.Uri.parse("jee-widget://button/$requestCode")
             return PendingIntent.getBroadcast(
