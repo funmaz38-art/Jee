@@ -11,7 +11,6 @@ import android.graphics.Canvas
 import android.graphics.Paint
 import android.graphics.RectF
 import android.os.Bundle
-import android.view.View
 import android.widget.RemoteViews
 import java.util.Locale
 import kotlin.math.max
@@ -90,26 +89,6 @@ class SyllabusWidgetProvider : AppWidgetProvider() {
                 views.setTextViewText(R.id.widget_projected, "${projectedMarks.oneDecimal()}/360")
                 views.setTextViewText(R.id.widget_accuracy, "${averageAccuracy.oneDecimal()}%")
                 views.setTextViewText(R.id.widget_marks_left, "${pendingMarks.oneDecimal()} m")
-
-                val options = manager.getAppWidgetOptions(id)
-                val width = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_WIDTH)
-                val height = options.getInt(AppWidgetManager.OPTION_APPWIDGET_MIN_HEIGHT)
-                views.setViewVisibility(
-                    R.id.widget_mini_rings,
-                    if (width >= 300 && height >= 155) View.VISIBLE else View.GONE
-                )
-                views.setViewVisibility(
-                    R.id.widget_subjects,
-                    if (width >= 330 && height >= 245) View.VISIBLE else View.GONE
-                )
-                views.setViewVisibility(
-                    R.id.widget_combined,
-                    if (width >= 330 && height >= 300) View.VISIBLE else View.GONE
-                )
-                views.setViewVisibility(
-                    R.id.widget_projection,
-                    if (width >= 330 && height >= 355) View.VISIBLE else View.GONE
-                )
 
                 val launch = PendingIntent.getActivity(
                     context,

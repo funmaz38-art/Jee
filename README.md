@@ -1,6 +1,6 @@
 # JEE 360
 
-A native Kotlin Android syllabus and marks tracker built from the supplied `index.html` blueprint. It includes all 86 Physics, Chemistry, and Mathematics chapters, the fixed chapter weightages, per-chapter accuracy, local progress storage, and a resizable home-screen widget. The checklist is opened only by tapping **CHE LEFT**.
+A native Kotlin Android syllabus and marks tracker built from the supplied `index.html` blueprint. It includes all 86 Physics, Chemistry, and Mathematics chapters, the fixed chapter weightages, per-chapter accuracy, local progress storage, and a resizable home-screen widget that mirrors the full dashboard. The checklist is opened only by tapping **CHE LEFT**.
 
 The app has no WebView, ads, external app dependencies, or Internet permission. Checklist changes are stored on-device in `SharedPreferences` and immediately refresh the widget.
 

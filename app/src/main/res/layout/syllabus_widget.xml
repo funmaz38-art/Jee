@@ -22,8 +22,8 @@
             android:orientation="horizontal">
 
             <FrameLayout
-                android:layout_width="72dp"
-                android:layout_height="72dp">
+                android:layout_width="92dp"
+                android:layout_height="92dp">
 
                 <ImageView
                     android:id="@+id/widget_ring_main"
@@ -105,7 +105,7 @@
 
             <LinearLayout
                 android:layout_width="0dp"
-                android:layout_height="42dp"
+                android:layout_height="52dp"
                 android:layout_marginEnd="5dp"
                 android:layout_weight="1"
                 android:background="@drawable/widget_inner_card"
@@ -115,8 +115,8 @@
 
                 <ImageView
                     android:id="@+id/widget_ring_phy"
-                    android:layout_width="32dp"
-                    android:layout_height="32dp"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
                     android:contentDescription="Physics progress" />
 
                 <LinearLayout
@@ -130,7 +130,7 @@
                         android:layout_height="wrap_content"
                         android:text="PHY LEFT"
                         android:textColor="#B8B8BC"
-                        android:textSize="8sp"
+                        android:textSize="9sp"
                         android:textStyle="bold" />
 
                     <TextView
@@ -139,14 +139,14 @@
                         android:layout_height="wrap_content"
                         android:text="94%"
                         android:textColor="#FF5252"
-                        android:textSize="10sp"
+                        android:textSize="11sp"
                         android:textStyle="bold" />
                 </LinearLayout>
             </LinearLayout>
 
             <LinearLayout
                 android:layout_width="0dp"
-                android:layout_height="42dp"
+                android:layout_height="52dp"
                 android:layout_marginEnd="5dp"
                 android:layout_weight="1"
                 android:background="@drawable/widget_inner_card"
@@ -156,8 +156,8 @@
 
                 <ImageView
                     android:id="@+id/widget_ring_che"
-                    android:layout_width="32dp"
-                    android:layout_height="32dp"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
                     android:contentDescription="Chemistry progress" />
 
                 <LinearLayout
@@ -171,7 +171,7 @@
                         android:layout_height="wrap_content"
                         android:text="CHE LEFT"
                         android:textColor="#B8B8BC"
-                        android:textSize="8sp"
+                        android:textSize="9sp"
                         android:textStyle="bold" />
 
                     <TextView
@@ -180,14 +180,14 @@
                         android:layout_height="wrap_content"
                         android:text="98%"
                         android:textColor="#FF5252"
-                        android:textSize="10sp"
+                        android:textSize="11sp"
                         android:textStyle="bold" />
                 </LinearLayout>
             </LinearLayout>
 
             <LinearLayout
                 android:layout_width="0dp"
-                android:layout_height="42dp"
+                android:layout_height="52dp"
                 android:layout_weight="1"
                 android:background="@drawable/widget_inner_card"
                 android:gravity="center_vertical"
@@ -196,8 +196,8 @@
 
                 <ImageView
                     android:id="@+id/widget_ring_mat"
-                    android:layout_width="32dp"
-                    android:layout_height="32dp"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
                     android:contentDescription="Mathematics progress" />
 
                 <LinearLayout
@@ -211,7 +211,7 @@
                         android:layout_height="wrap_content"
                         android:text="MAT LEFT"
                         android:textColor="#B8B8BC"
-                        android:textSize="8sp"
+                        android:textSize="9sp"
                         android:textStyle="bold" />
 
                     <TextView
@@ -220,7 +220,7 @@
                         android:layout_height="wrap_content"
                         android:text="91%"
                         android:textColor="#FF5252"
-                        android:textSize="10sp"
+                        android:textSize="11sp"
                         android:textStyle="bold" />
                 </LinearLayout>
             </LinearLayout>
@@ -237,6 +237,7 @@
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:minHeight="100dp"
             android:layout_marginEnd="5dp"
             android:layout_weight="1"
             android:background="@drawable/widget_inner_light_card"
@@ -257,7 +258,7 @@
                 android:layout_height="wrap_content"
                 android:text="6.0%"
                 android:textColor="#18181B"
-                android:textSize="15sp"
+                android:textSize="17sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -266,12 +267,13 @@
                 android:layout_height="wrap_content"
                 android:text="2/26 ch · 7.2/120 m"
                 android:textColor="#C84327"
-                android:textSize="8sp" />
+                android:textSize="9sp" />
         </LinearLayout>
 
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:minHeight="100dp"
             android:layout_marginEnd="5dp"
             android:layout_weight="1"
             android:background="@drawable/widget_inner_light_card"
@@ -292,7 +294,7 @@
                 android:layout_height="wrap_content"
                 android:text="2.5%"
                 android:textColor="#18181B"
-                android:textSize="15sp"
+                android:textSize="17sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -301,12 +303,13 @@
                 android:layout_height="wrap_content"
                 android:text="1/31 ch · 3.0/120 m"
                 android:textColor="#C84327"
-                android:textSize="8sp" />
+                android:textSize="9sp" />
         </LinearLayout>
 
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
+            android:minHeight="100dp"
             android:layout_weight="1"
             android:background="@drawable/widget_inner_light_card"
             android:orientation="vertical"
@@ -326,7 +329,7 @@
                 android:layout_height="wrap_content"
                 android:text="9.5%"
                 android:textColor="#18181B"
-                android:textSize="15sp"
+                android:textSize="17sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -335,7 +338,7 @@
                 android:layout_height="wrap_content"
                 android:text="4/29 ch · 11.4/120 m"
                 android:textColor="#C84327"
-                android:textSize="8sp" />
+                android:textSize="9sp" />
         </LinearLayout>
     </LinearLayout>
 
@@ -344,6 +347,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="7dp"
+        android:minHeight="68dp"
         android:background="@drawable/widget_inner_warm_card"
         android:orientation="horizontal"
         android:padding="8dp">
@@ -423,6 +427,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="7dp"
+        android:minHeight="68dp"
         android:background="@drawable/widget_inner_light_card"
         android:orientation="horizontal"
         android:padding="8dp">
