@@ -11,3 +11,7 @@ The app has no WebView, ads, external app dependencies, or Internet permission. 
 ```
 
 The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. The GitHub Actions workflow at `.github/workflows/build-apk.yml` builds it on Ubuntu with JDK 17 and uploads it as the `app-debug` artifact.
+
+## Download
+
+[Download the verified APK](https://raw.githubusercontent.com/funmaz38-art/Jee/main/downloads/app-debug.apk)
