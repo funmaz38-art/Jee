@@ -138,7 +138,7 @@ class MainActivity : Activity() {
             orientation = LinearLayout.VERTICAL
         }
         dashboardRoot = body
-        scroll.addView(body, ScrollView.LayoutParams(-1, -2))
+        scroll.addView(body, ViewGroup.LayoutParams(-1, -2))
         scroll.setOnApplyWindowInsetsListener { view, insets ->
             view.setPadding(
                 dp(16),
@@ -460,7 +460,7 @@ class MainActivity : Activity() {
             setPadding(dp(16), 0, dp(16), dp(14))
         }
         checklistItems = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        listScroll.addView(checklistItems, ScrollView.LayoutParams(-1, -2))
+        listScroll.addView(checklistItems, ViewGroup.LayoutParams(-1, -2))
         container.addView(listScroll, LinearLayout.LayoutParams(-1, 0, 1f))
         dialog.setContentView(container)
         dialog.window?.apply {
@@ -593,7 +593,7 @@ class MainActivity : Activity() {
             typeface = Typeface.DEFAULT_BOLD
             gravity = Gravity.CENTER
             setPadding(dp(9), 0, dp(9), 0)
-            setOnClickListener(action)
+            setOnClickListener { action() }
             tag = greenActive
         }
 
