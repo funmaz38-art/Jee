@@ -139,6 +139,15 @@ class MainActivity : Activity() {
         }
         dashboardRoot = body
         scroll.addView(body, ScrollView.LayoutParams(-1, -2))
+        scroll.setOnApplyWindowInsetsListener { view, insets ->
+            view.setPadding(
+                dp(16),
+                dp(12) + insets.systemWindowInsetTop,
+                dp(16),
+                dp(24) + insets.systemWindowInsetBottom
+            )
+            insets
+        }
 
         val ringCard = card(body, 16, WHITE, 24)
         val darkPanel = LinearLayout(this).apply {
