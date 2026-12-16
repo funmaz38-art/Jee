@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "JEE360"
+rootProject.name = "JEESyllabus4x2Widget"
 include(":app")

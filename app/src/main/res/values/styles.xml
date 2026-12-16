@@ -1,11 +1,17 @@
 <resources>
-    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+    <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="android:fontFamily">sans</item>
-        <item name="android:colorAccent">#10B981</item>
+        <item name="android:colorAccent">#12A883</item>
+        <item name="android:statusBarColor">#EAE9E4</item>
+        <item name="android:navigationBarColor">#EAE9E4</item>
         <item name="android:windowLightStatusBar">true</item>
-        <item name="android:statusBarColor">#F7F6F2</item>
-        <item name="android:navigationBarColor">#F7F6F2</item>
-        <item name="android:windowLightNavigationBar">true</item>
-        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+
+    <style name="AddChapterDialogTheme" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowDimAmount">0.25</item>
+        <item name="android:colorAccent">#12A883</item>
     </style>
 </resources>

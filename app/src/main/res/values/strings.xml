@@ -1,4 +1,5 @@
 <resources>
-    <string name="app_name">JEE 360</string>
-    <string name="widget_description">JEE syllabus progress and marks</string>
+    <string name="app_name">JEE Syllabus Widget</string>
+    <string name="widget_description">Interactive JEE 4x2 syllabus dashboard and checklist</string>
+    <string name="widget_empty">No chapters match these filters</string>
 </resources>

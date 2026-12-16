@@ -1,17 +1,13 @@
-# JEE 360
+# JEE Syllabus 4x2 Widget
 
-A native Kotlin Android syllabus and marks tracker built from the supplied `index.html` blueprint. It includes all 86 Physics, Chemistry, and Mathematics chapters, the fixed chapter weightages, per-chapter accuracy, local progress storage, and a resizable home-screen widget that mirrors the full dashboard. The checklist is opened only by tapping **CHE LEFT**.
+An offline Kotlin Android app centered on an interactive, resizable home-screen widget. The widget contains both the dashboard and the syllabus checklist; chapter actions, filters, and accuracy controls run in place without opening the launcher activity. Only the custom-chapter `+` control opens the small input dialog.
 
-The app has no WebView, ads, external app dependencies, or Internet permission. Checklist changes are stored on-device in `SharedPreferences` and immediately refresh the widget.
+All 86 fixed chapter records and default completed chapters are ported from the supplied `JEE Syllabus 4x2 Widget.html`. User state, custom chapters, filters, and widget mode are kept locally in `SharedPreferences`. The app requests no Internet permission and uses no WebView, ads, or network services.
 
 ## Build
 
 ```sh
-./gradlew assembleDebug
+./gradlew assembleDebug --no-daemon
 ```
 
-The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. The GitHub Actions workflow at `.github/workflows/build-apk.yml` builds it on Ubuntu with JDK 17 and uploads it as the `app-debug` artifact.
-
-## Download
-
-[Download the verified APK](https://raw.githubusercontent.com/funmaz38-art/Jee/main/downloads/app-debug.apk)
+GitHub Actions builds the debug APK on Ubuntu with Temurin JDK 17 and uploads it as `JEE-Syllabus-4x2-Widget-APK`.

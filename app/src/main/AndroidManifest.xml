@@ -1,9 +1,15 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
+        <activity
+            android:name=".AddChapterActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:noHistory="true"
+            android:theme="@style/AddChapterDialogTheme" />
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -12,11 +18,22 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <service
+            android:name=".ChapterRemoteViewsService"
+            android:exported="false"
+            android:permission="android.permission.BIND_REMOTEVIEWS" />
         <receiver
             android:name=".SyllabusWidgetProvider"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.funmaz38art.jeewidget.OPEN_CHECKLIST" />
+                <action android:name="com.funmaz38art.jeewidget.CLOSE_CHECKLIST" />
+                <action android:name="com.funmaz38art.jeewidget.SUBJECT" />
+                <action android:name="com.funmaz38art.jeewidget.CLASS_FILTER" />
+                <action android:name="com.funmaz38art.jeewidget.BRANCH_FILTER" />
+                <action android:name="com.funmaz38art.jeewidget.ROW_ACTION" />
+                <action android:name="com.funmaz38art.jeewidget.RESTORE_STATE" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"

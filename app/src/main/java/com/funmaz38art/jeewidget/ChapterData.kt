@@ -1,4 +1,4 @@
-package com.funmaz38art.jee
+package com.funmaz38art.jeewidget
 
 data class Chapter(
     val id: String,

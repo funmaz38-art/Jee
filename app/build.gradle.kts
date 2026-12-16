@@ -4,8 +4,16 @@ plugins {
 }
 
 android {
-    namespace = "com.funmaz38art.jee"
-    compileSdk = 35
+    namespace = "com.funmaz38art.jeewidget"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = "com.funmaz38art.jeewidget"
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0"
+    }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -15,12 +23,8 @@ android {
     kotlinOptions {
         jvmTarget = "17"
     }
+}
 
-    defaultConfig {
-        applicationId = "com.funmaz38art.jee"
-        minSdk = 23
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
-    }
+dependencies {
+    implementation("com.google.android.material:material:1.12.0")
 }
