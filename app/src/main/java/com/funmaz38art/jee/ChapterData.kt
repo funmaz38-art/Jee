@@ -1,0 +1,112 @@
+package com.funmaz38art.jee
+
+data class Chapter(
+    val id: String,
+    val name: String,
+    val schoolClass: String,
+    val branch: String,
+    val weight: Double
+)
+
+object ChapterData {
+    val subjects = linkedMapOf(
+        "phy" to "Physics",
+        "che" to "Chemistry",
+        "mat" to "Mathematics"
+    )
+
+    val chapters = mapOf(
+        "phy" to listOf(
+            Chapter("p1", "Basic Math & Vectors", "11", "Mechanics", 1.0),
+            Chapter("p2", "Units, Dimensions & Errors", "11", "Mechanics", 3.0),
+            Chapter("p3", "Kinematics (1D, 2D & Relative Motion)", "11", "Mechanics", 3.0),
+            Chapter("p4", "Newton's Laws of Motion & Friction", "11", "Mechanics", 2.5),
+            Chapter("p5", "Circular Motion", "11", "Mechanics", 2.0),
+            Chapter("p6", "Work, Power & Energy", "11", "Mechanics", 2.5),
+            Chapter("p7", "Centre of Mass & Collisions", "11", "Mechanics", 4.0),
+            Chapter("p8", "Rotational Motion (Rigid Body Dynamics)", "11", "Mechanics", 9.0),
+            Chapter("p9", "Gravitation", "11", "Mechanics", 3.0),
+            Chapter("p10", "Fluid Mechanics", "11", "Properties", 4.5),
+            Chapter("p11", "Elasticity, Surface Tension & Viscosity", "11", "Properties", 3.0),
+            Chapter("p12", "Thermal Expansion, Calorimetry & Heat Transfer", "11", "Thermal", 4.0),
+            Chapter("p13", "KTG & Thermodynamics", "11", "Thermal", 6.0),
+            Chapter("p14", "Simple Harmonic Motion (SHM)", "11", "Waves", 3.5),
+            Chapter("p15", "Waves on a String", "11", "Waves", 1.5),
+            Chapter("p16", "Sound Waves", "11", "Waves", 2.0),
+            Chapter("p17", "Geometrical Optics (Ray Optics)", "12", "Optics", 6.5),
+            Chapter("p18", "Electrostatics & Gauss's Law", "12", "Electrodynamics", 7.0),
+            Chapter("p19", "Capacitance", "12", "Electrodynamics", 3.5),
+            Chapter("p20", "Current Electricity", "12", "Electrodynamics", 4.5),
+            Chapter("p21", "Magnetic Effects of Current & Magnetism", "12", "Electrodynamics", 5.5),
+            Chapter("p22", "Electromagnetic Induction (EMI)", "12", "Electrodynamics", 3.5),
+            Chapter("p23", "Alternating Current & EM Waves", "12", "Electrodynamics", 2.0),
+            Chapter("p24", "Wave Optics", "12", "Optics", 3.5),
+            Chapter("p25", "Modern Physics (Photoelectric, Atomic, X-Rays)", "12", "Modern", 6.0),
+            Chapter("p26", "Nuclear Physics & Radioactivity", "12", "Modern", 3.5)
+        ),
+        "che" to listOf(
+            Chapter("c1", "Mole Concept", "11", "Physical", 2.5),
+            Chapter("c2", "Atomic Structure", "11", "Physical", 3.0),
+            Chapter("c3", "Gaseous State (Real & Ideal Gases)", "11", "Physical", 2.5),
+            Chapter("c4", "Thermodynamics & Thermochemistry", "11", "Physical", 5.5),
+            Chapter("c5", "Chemical Equilibrium", "11", "Physical", 2.0),
+            Chapter("c6", "Ionic Equilibrium", "11", "Physical", 3.5),
+            Chapter("c7", "Redox & Equivalent Concept", "11", "Physical", 2.0),
+            Chapter("c8", "Liquid Solutions & Colligative Properties", "12", "Physical", 3.0),
+            Chapter("c9", "Chemical Kinetics & Nuclear Chemistry", "12", "Physical", 3.5),
+            Chapter("c10", "Electrochemistry", "12", "Physical", 4.0),
+            Chapter("c11", "Solid State", "12", "Physical", 2.0),
+            Chapter("c12", "Surface Chemistry", "12", "Physical", 1.5),
+            Chapter("c13", "Quantum Numbers & Periodic Table", "11", "Inorganic", 2.5),
+            Chapter("c14", "Chemical Bonding", "11", "Inorganic", 5.5),
+            Chapter("c15", "s-Block Elements & Hydrogen", "11", "Inorganic", 2.0),
+            Chapter("c16", "p-Block Elements (Groups 13 & 14)", "11", "Inorganic", 2.0),
+            Chapter("c17", "Coordination Compounds", "12", "Inorganic", 5.5),
+            Chapter("c18", "Metallurgy", "12", "Inorganic", 2.5),
+            Chapter("c19", "p-Block Elements (Groups 15 to 18)", "12", "Inorganic", 4.0),
+            Chapter("c20", "d & f-Block Elements", "12", "Inorganic", 2.5),
+            Chapter("c21", "Qualitative Salt Analysis", "12", "Inorganic", 3.5),
+            Chapter("c22", "IUPAC Nomenclature & Structural Identification", "11", "Organic", 1.0),
+            Chapter("c23", "General Organic Chemistry (GOC)", "11", "Organic", 4.0),
+            Chapter("c24", "Structural & Stereoisomerism", "11", "Organic", 4.0),
+            Chapter("c25", "Hydrocarbons (Alkanes, Alkenes, Alkynes)", "11", "Organic", 4.0),
+            Chapter("c26", "ORM-I & II (Alkyl Halides, Alcohols, Ethers)", "12", "Organic", 5.5),
+            Chapter("c27", "Aromatic Compounds (Benzene & Phenols)", "12", "Organic", 3.5),
+            Chapter("c28", "Carbonyl Compounds (Aldehydes & Ketones)", "12", "Organic", 5.5),
+            Chapter("c29", "Carboxylic Acids & Derivatives", "12", "Organic", 2.5),
+            Chapter("c30", "Amines & Nitrogen Compounds", "12", "Organic", 2.5),
+            Chapter("c31", "Biomolecules, Polymers & POC", "12", "Organic", 2.5)
+        ),
+        "mat" to listOf(
+            Chapter("m1", "Fundamentals of Mathematics & Sets", "11", "Algebra", 1.5),
+            Chapter("m2", "Logarithm", "11", "Algebra", 1.5),
+            Chapter("m3", "Quadratic Equations", "11", "Algebra", 3.0),
+            Chapter("m4", "Sequence & Series", "11", "Algebra", 3.5),
+            Chapter("m5", "Trigonometric Ratios & Identities", "11", "Trigonometry", 2.0),
+            Chapter("m6", "Trigonometric Equations", "11", "Trigonometry", 1.5),
+            Chapter("m7", "Solution of Triangles (SOT)", "11", "Trigonometry", 1.5),
+            Chapter("m8", "Straight Lines", "11", "Coordinate", 2.5),
+            Chapter("m9", "Circle", "11", "Coordinate", 3.0),
+            Chapter("m10", "Parabola", "11", "Coordinate", 3.0),
+            Chapter("m11", "Ellipse & Hyperbola", "11", "Coordinate", 3.5),
+            Chapter("m12", "Permutation & Combination (P&C)", "11", "Algebra", 4.5),
+            Chapter("m13", "Binomial Theorem", "11", "Algebra", 2.5),
+            Chapter("m14", "Complex Numbers", "11", "Algebra", 5.5),
+            Chapter("m15", "Statistics", "11", "Algebra", 1.5),
+            Chapter("m16", "Relations & Functions", "12", "Calculus", 3.5),
+            Chapter("m17", "Inverse Trigonometric Functions (ITF)", "12", "Calculus", 2.0),
+            Chapter("m18", "Limits", "12", "Calculus", 2.5),
+            Chapter("m19", "Continuity & Differentiability (LCD)", "12", "Calculus", 3.0),
+            Chapter("m20", "Methods of Differentiation (MOD)", "12", "Calculus", 1.0),
+            Chapter("m21", "Application of Derivatives (AOD)", "12", "Calculus", 6.0),
+            Chapter("m22", "Indefinite Integration", "12", "Calculus", 2.0),
+            Chapter("m23", "Definite Integration", "12", "Calculus", 6.5),
+            Chapter("m24", "Area Under Curves (AUC)", "12", "Calculus", 2.5),
+            Chapter("m25", "Differential Equations", "12", "Calculus", 4.0),
+            Chapter("m26", "Matrices & Determinants", "12", "Algebra", 8.0),
+            Chapter("m27", "Vector Algebra", "12", "Vectors & 3D", 5.0),
+            Chapter("m28", "3D Coordinate Geometry", "12", "Vectors & 3D", 6.5),
+            Chapter("m29", "Probability", "12", "Algebra", 7.0)
+        )
+    )
+}
